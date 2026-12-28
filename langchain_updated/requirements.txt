@@ -2,5 +2,5 @@ langchain
 langchain_community
 langchain-openai
 langchain-groq
-python-dotnev
+python-dotenv
 langchain-google-genai
